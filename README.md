@@ -46,3 +46,13 @@ El sistema actualmente muestra:
 - Renderizado básico de la aplicación
 
 > Este sprint representa la base estructural sobre la cual se desarrollarán las siguientes funcionalidades del e-commerce.
+
+### Historias de usuario trabajadas
+- HU1: Como usuario, quiero visualizar productos disponibles para conocer la oferta de la tienda
+- HU2: Como usuario, quiero navegar en la aplicación para explorar el contenido fácilmente
+- HU3: Como usuario, quiero interactuar con una interfaz clara para mejorar mi experiencia
+
+---
+
+### Entregable del Sprint
+Se desarrolló una aplicación funcional básica que permite visualizar una interfaz inicial con navegación y estructura preparada para futuras funcionalidades del sistema e-commerce.
