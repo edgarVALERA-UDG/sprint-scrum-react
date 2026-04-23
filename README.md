@@ -36,3 +36,13 @@ npm start
 
 Abrir en navegador:
 http://localhost:3000
+
+## Evidencia del Sprint
+
+El sistema actualmente muestra:
+
+- Interfaz inicial funcional
+- Barra de navegación (Navbar)
+- Renderizado básico de la aplicación
+
+> Este sprint representa la base estructural sobre la cual se desarrollarán las siguientes funcionalidades del e-commerce.
